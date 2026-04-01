@@ -1,0 +1,8 @@
+This repository contains a Zed extension for Lean 4.
+
+It includes material derived from the following Apache-2.0 licensed projects:
+
+- https://github.com/leanprover/vscode-lean4
+- https://github.com/owlx56/zed-lean4
+
+The extension source in this repository adapts those upstream projects for Zed's extension model.
